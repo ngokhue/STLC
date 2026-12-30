@@ -1,0 +1,11 @@
+	1. Các phương pháp phân tích yêu cầu:
+		a. Phân rã yêu cầu lớn thành các yêu cầu nhỏ
+		b. Phân tích các logic nghiệp vụ: điều kiện đầu vào, điều kiện đầu ra, công thức tính toán
+		c. Phân tích ảnh hưởng của yêu cầu với hệ thống hiện tại
+		d. Phân tích các khoảng trống (GAB) giữa yêu cầu và hệ thống hiện tại
+		e. Phân tích theo luồng tương tác Actor - System
+		f. Phân tích tương tác giữa các hệ thống / API
+		g. Phân tích dựa trên rủi ro (Risk = Tần suất x impact)
+		h. Phân tích các trường hợp ngoại lệ
+		i. Phân tích luồng dữ liệu
+	2.
