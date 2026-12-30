@@ -1,0 +1,49 @@
+	8. Estimate
+		a. Kỹ năng estimate
+			i. Phân tích yêu cầu, xác định business rule, luồng nghiệp vụ
+			ii. Xác định scope: in/out
+			iii. Đánh giá độ phức tạp của từng chức năng
+			iv. Ước lượng số testcase và độ phức tạp khi thiết kế
+			v. Đánh giá Technical Knowledge
+			vi. Đánh giá rủi ro ảnh hưởng đến effort
+			vii. Resource level
+			viii. History data
+			
+		b. Phương pháp estimate
+			i. Ước lượng tương tự (dùng history)
+			ii. Bottom-up Estimation – Ước lượng từ dưới lên
+				1) chia dự án thành các công việc nhỏ (WBS – Work Breakdown Structure), estimate từng task rồi cộng lại
+		c. Ước lượng 3 điểm
+			- Optimistic (O): Trường hợp tốt nhất.
+			- Most Likely (M): Trường hợp có khả năng xảy ra cao nhất.
+			- Pessimistic (P): Trường hợp xấu nhất.
+			§ Cách 1: Trung bình 3 điểm
+			§ Cách 2: (O + 4M + P) / 6
+		d. Planning Poker / Wideband Delphi – Ước lượng theo nhóm
+	9. Bảo mật
+		a. Authentication: Xác định người dùng
+			i. Login với tk hợp lệ
+			ii. Sai pass
+			iii. Username ko tồn tại
+			iv. Bỏ trống thông tin
+			v. Session/token sau khi logout
+			vi. Truy cập sau logout
+			vii. Tk bị khóa
+		b. Authorization
+			i. Kiểm tra phân quyền
+		c. Session Management
+			i. Session hết hạn
+			ii. Logout
+			iii. Đăng nhập từ nhiều thiết bị
+			iv. Ko hoạt động sau 1 thời gian
+			v. Truy cập bằng session cũ
+			vi. Đăng nhập tk khác trên cùng browser
+		d. Input validation: kiểm tra dữ liệu đầu vào
+			i. Input rỗng
+			ii. Input sai format
+			iii. Vượt độ dài cho phép, ký tự đặc biệt
+			iv. Dữ liệu bất thường, HTML/script
+		e. SQL Injection ' OR '1'='1
+		f. XSS – Cross-Site Scripting
+			i. Nhập script HTML vào trường input
+IDOR: check phân quyền, view profile của user khác khi change ID URL/API
