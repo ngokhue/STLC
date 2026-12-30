@@ -8,4 +8,95 @@
 		g. Phân tích dựa trên rủi ro (Risk = Tần suất x impact)
 		h. Phân tích các trường hợp ngoại lệ
 		i. Phân tích luồng dữ liệu
-	2.
+	2. Các Kỹ thuật thiết kế testcase:
+		a. Kỹ thuật kiểm thử hộp đen (Black-box)
+			i. Phân vùng tương đương
+			ii. Phân tích giá trị biên
+			iii. Bảng quyết định
+			iv. Chuyển đổi trạng thái
+			v. Kiểm thử trường hợp sử dụng (Use case testing)
+		b. Kỹ thuật kiểm thử hộp trắng (White-box)
+			i. Bao phủ câu lệnh (Statement Coverage): đảm bảo mọi câu lệnh trong mã nguồn được chạy ít nhất 1 lân
+			ii. Bao phủ nhánh/quyết định (Decision Coverage): Kiểm tra từng điều kiện con trong biểu thứ logic nhận cả giá trị đúng và sai
+			iii. Bao phủ đường đi (Path Coverage): Kiểm tra các luồng thực thi từ đầu đến cuối qua các nhánh của chương trình
+		c. Kỹ thuật dựa trên kinh nghiệm
+			i. Đoán lỗi (Error Guessing): dự đoán dựa trên kinh nghiệm, vd nhập số âm, chuỗi rỗng, ký tự đặc biệt, mất mạng,…
+			ii. Kiểm thử khám phá (Exploratorry Testing): tìm hiểu hệ thống, thiết kế tcs và thực thi song song, linh hoạt theo những gì quan sát đc trên màn hình, API
+			iii. Danh sách kiểm tra (Checklist-based Testing): Dùng 1 ds các tiêu chí/điểm cần kiểm tra (VD UI, bảo mật cơ bản, phân quyền) để đảm bảo không bỏ sót hạng mục quan trọng
+	3. Phương pháp review testcase:
+		a. Chuẩn hóa và bóc tách requirement trước
+			i. AI cần hiểu và liệt kê toàn bộ điều kiện nghiệp vụ từ tài liệu đặc tả -> yc AI trích xuất danh sách các Business Rule, Acceptance Criteria, các luồng chính/phụ, điều kiện ràng buộc dữ liệu
+		b. Đối chiếu chéo với Requirement Traceability Matrix
+		c. Áp dụng kỹ thuật thiết kế Testcase để soi lỗ hổng sâu: yc AI rà soát bộ testcase dưới lăng kính của các kỹ thuật cụ thể
+		d. Tối ưu hóa & Loại bỏ Testcase dư thừa
+			i. Yc AI phát hiện các tcs bị trùng lặp mục tiêu kiểm thử, các bước thừa thãi hoặc Expected viết mơ hồ
+			ii. Đề xuất các tcs bổ sung
+		e. Chia nhỏ thành các Feature/Module/API
+		f. Cung cấp Context kiến trúc hệ thống
+		g. Human in the loop: cần đối chiếu lại với BRD, confirm với BA/PO…
+	4. Quy trình quản lý lỗi
+		a. Mục đích: Đảm bảo lỗi được xử lý đúng mức độ ưu tiên, ko bị bỏ sót, không bị reopen nhiều lần và ko ảnh hưởng tiến độ release
+		b. Sau khi re-test bug ok -> cần đánh giá những chức năng liên quan có thể bị ảnh hưởng
+		c. Bug management:
+			i. Bug Triage Meeting:
+				1) Review các bug: Mới, Critital/High, quá hạn, Reopen, Blocked, Cannot Reproduce
+				2) Thống nhất PIC xử lý và deadline
+				3) Đánh giá ảnh hưởng tới SIT/UAT/Release
+			ii. Bug Metrics
+				1) Dashboard bug: total, open
+				2) Severity, Priority
+				3) Asign
+				4) Reopen
+				5) Trending
+				6) Module
+	5. STLC
+		a. Requirement Analysis
+			i. Review BRD, SRS, User Story, Acceptance Criteria
+			ii. Phân tích business rule
+			iii. Xđ Functional và Non-functional
+			iv. Xđ các hệ thống, API liên quan
+			v. Phát hiện Requirement thiếu, mâu thuẫn hoặc chưa rõ
+			vi. QnA & trao đổi với BA/PO để làm rõ yc
+			vii. Đánh giá rủi ro ban đầu
+		b. Test Planning
+			i. Inscope, out scope
+			ii. Test Strategy: xđ phương pháp và cấp độ kiểm thử
+			iii. Test Type: Functional, Integration, Regression, Performance
+			iv. Resource
+			v. Estimation
+			vi. Schedule
+			vii. Risk Management
+			viii. Entry/Exit Criteria
+			ix. Test tool
+		c. Testcase Development
+			i. Xđ Test scenario
+			ii. TCs
+			iii. Test data
+			iv. Review Testcase
+			v. Chuẩn bị SQL/API scripts nếu cần
+		d. Test Environment Setup
+			i. Cbi môi trường
+			ii. Kiểm tra phiên bản ứng dụng
+			iii. Kiểm tra kết nối Database
+			iv. Kiểm tra API và các hệ thống tích hợp
+			v. Chuẩn bị tài khoản và phân quyền
+			vi. Kiểm tra cấu hình hệ thống
+			vii. Smoke test để xn mt hd
+		e. Test Execution
+			i. Kiểm tra build version
+			ii. Smoke test
+			iii. Execute test, ghi nhận actual result, so sánh vs expect, cập nhật trạng thái execute
+			iv. Tạo và theo dõi Bug
+			v. Re-test bug
+			vi. Regression test
+			vii. Cập nhật tiến độ và báo cáo
+		f. Test Cycle Closure
+			i. Đánh giá Test Execution Coverrage
+			ii. Đánh giá Requirement Coverrage
+			iii. Review các bug còn tồn đọng
+			iv. Đánh giá Severity và Release Risk
+			v. Kiểm tra Exit Criteria
+			vi. Test Summary Report
+			vii. Đề xuất Go/No o
+			viii. Lessons Learned
+
