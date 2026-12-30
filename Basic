@@ -99,4 +99,44 @@
 			vi. Test Summary Report
 			vii. Đề xuất Go/No o
 			viii. Lessons Learned
+		6. Test Strategy - Mục đích
+		a. Xác định phương pháp tiếp cận phù hợp với dự án
+		b. Đảm bảo các hoạt động kiểm thử tập trung vào những khu vực có rủi ro cao
+		c. Xác định cấp độ, loại hình và kỹ thuật kiểm thử
+		d. Tối ưu nguồn lực, thời gian và chi phí
+		e. Thiết lập tiêu chuẩn chất lượng và cách đo lường kết quả
+		Tiêu chí	Test Strategy	Test Plan
+		Bản chất	Định hướng kiểm thử	Kế hoạch triển khai
+		Mục tiêu	Xác định cách tiếp cận kiểm thử	Xác định công việc cụ thể
+		Phạm vi	Tổng thể hoặc cấp dự án	Dự án, Release, Test Cycle
+		Nội dung	Approach, Test Levels, Test Types, Risk Strategy	Scope, Resource, Timeline, Estimation
+		Trả lời	Kiểm thử như thế nào?	Ai làm gì, khi nào, ở đâu?
+		Người xây dựng	QA Manager, Test Manager, Test Lead	Test Lead
+		Thay đổi	Thường ổn định hơn	Thường xuyên cập nhật hơn
+		
+	7. Test Strategy
+		a. Xđ Test Level: Các cấp độ kiểm thử
+			i. Unit testing
+			ii. Integration Testing
+			iii. System Testing
+			iv. Acceptance Testing
+		b. Xđ Test Type: Các loại hình kiểm thử
+			i. Functional Testing
+			ii. API Testing
+			iii. Integration Testing
+			iv. Database Testing 
+			v. Regression Testing
+			vi. Performance Testing
+			vii. Security Testing
+		c. Test Approach - Phương pháp tiếp cận kiểm thử
+			i. Requirement-Based Testing: thiết kế tcs dứa trên requirement, đảm bảo moi yc đầu có kiểm thử tương ứng
+			ii. Risk-Based Testing: Ưu tiên kiểm thử chức năng có rủi ro cao
+			iii. Exploratory Testing
+			iv. Data-Driven Testing: sử dụng nhiều bộ dữ liệu khác nhau để kiểm tra hành vi của hệ thống
+			v. Automation-Based Testing
+			vi. Shift-Left Testing
+		d. Test design Techniques
+		e. Automation Strategy: chiến lược tự động hóa
+
+
 
